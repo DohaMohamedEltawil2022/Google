@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google-modified design</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght=400;500;700&display=swap">
+</head>
+<body class="d-flex flex-column min-vh-100 text-white justify-content-between">
+
+    <nav class="navbar navbar-expand-lg bg-transparent p-3">
+        <div class="container-fluid">
+            <a class="navbar-brand m-0" href="https://www.google.com" target="_blank">
+                <i class="fa-brands fa-google fa-beat fa-lg" style="color: rgb(177, 151, 252);"></i>
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-last gap-3">
+                <label class="theme-toggle-btn" for="theme-input" title="Toggle Theme">
+                    <input type="checkbox" id="theme-input">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </label>
+
+                <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon flex-dark-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2 text-end align-items-center mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50 custom-nav-link px-3" href="index.html">
+                            <i class="fa-solid fa-house fa-beat fa-sm me-1" style="color: rgb(177, 151, 252);"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50 custom-nav-link px-3" href="https://mail.google.com" target="_blank">
+                            <i class="fa-solid fa-at fa-beat fa-sm me-1" style="color: rgb(177, 151, 252);"></i>Gmail
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50 custom-nav-link px-3" href="https://www.google.com/imghp" target="_blank">
+                            <i class="fa-solid fa-image fa-beat fa-sm me-1" style="color: rgb(177, 151, 252);"></i>Images
+                        </a>
+                    </li>
+                    <li class="nav-item custom-dropdown">
+                        <a class="nav-link text-white-50 custom-nav-link px-3" href="#">
+                            <i class="fa-solid fa-bars fa-beat fa-sm me-1" style="color: rgb(177, 151, 252);"></i>Menu
+                        </a>
+                        <div class="dropdown-glass-menu shadow-lg">
+                            <a href="https://drive.google.com" target="_blank"><i class="fa-solid fa-hard-drive text-primary me-2"></i> Drive</a>
+                            <a href="https://calendar.google.com" target="_blank"><i class="fa-solid fa-calendar-days text-warning me-2"></i> Calendar</a>
+                            <a href="https://news.google.com" target="_blank"><i class="fa-solid fa-newspaper text-info me-2"></i> News</a>
+                            <a href="https://maps.google.com" target="_blank"><i class="fa-solid fa-map-location-dot text-success me-2"></i> Maps</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-auto py-4">
+        <div class="row justify-content-center">
+            <div class="col-11 col-sm-10 col-md-8 col-lg-6 text-center">
+                
+                <div class="custom-logo display-1 fw-bold mb-4 select-none">
+                    <span class="c-purple">G</span><span class="c-pink">o</span><span class="c-purple">o</span><span class="c-pink">g</span><span class="c-light-purple">l</span><span class="c-pink">e</span>
+                </div>
+                
+                <form action="https://www.google.com/search" method="get" target="_blank">
+                    
+                    <div class="d-flex align-items-center bg-custom-input border border-secondary px-3 py-2 rounded-pill shadow-sm content-search-box mb-3">
+                        <i class="fa-solid fa-magnifying-glass fa-beat me-2" style="color: rgb(177, 151, 252);"></i>
+                        <input type="search" name="q" class="form-control border-0 bg-transparent p-0 shadow-none text-white custom-placeholder" placeholder="Search the creative web..." aria-label="Search" required>
+                    </div>
+
+                    <div class="d-flex justify-content-center gap-2 flex-wrap mb-4 search-filters-bar">
+                        <button type="submit" id="filter-all" class="filter-item active border-0"><i class="fa-solid fa-magnifying-glass small me-1"></i>All</button>
+                        <button type="submit" id="filter-images" class="filter-item border-0"><i class="fa-solid fa-image small me-1"></i>Images</button>
+                        <button type="submit" id="filter-videos" class="filter-item border-0"><i class="fa-solid fa-video small me-1"></i>Videos</button>
+                        <button type="submit" id="filter-news" class="filter-item border-0"><i class="fa-solid fa-newspaper small me-1"></i>News</button>
+                    </div>
+
+                    <div class="d-flex justify-content-center gap-2 mb-5">
+                        <button type="submit" class="btn btn-custom-purple btn-sm px-3 py-2 fw-semibold">Custom Search</button>
+                        <button type="submit" name="btnI" value="1" class="btn btn-outline-secondary text-white btn-sm px-3 py-2">I'm Feeling Creative</button>
+                    </div>
+                </form>
+                <div class="row justify-content-center g-3">
+                    <div class="col-auto">
+                        <a href="https://youtube.com" target="_blank" class="shortcut-card text-decoration-none text-white p-3 d-flex flex-column align-items-center justify-content-center" data-tooltip="Open YouTube">
+                            <i class="fa-brands fa-youtube fa-2x mb-2 text-danger"></i>
+                            <span class="small font-theme">YouTube</span>
+                        </a>
+                    </div>
+                    <div class="col-auto">
+                        <a href="https://facebook.com" target="_blank" class="shortcut-card text-decoration-none text-white p-3 d-flex flex-column align-items-center justify-content-center" data-tooltip="Open Facebook">
+                            <i class="fa-brands fa-facebook fa-2x mb-2 text-primary"></i>
+                            <span class="small font-theme">Facebook</span>
+                        </a>
+                    </div>
+                    <div class="col-auto">
+                        <a href="https://github.com" target="_blank" class="shortcut-card text-decoration-none text-white p-3 d-flex flex-column align-items-center justify-content-center" data-tooltip="Open GitHub">
+                            <i class="fa-brands fa-github fa-2x mb-2 text-light icon-git-theme"></i>
+                            <span class="small font-theme">GitHub</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <div class="floating-info d-flex align-items-center justify-content-center shadow">
+        <i class="fa-solid fa-circle-info text-white"></i>
+        <span class="info-text small ms-2">Designed by Doha</span>
+    </div>
+
+    <div class="container mb-4">
+        <footer class="custom-floating-footer px-4 py-3 text-center">
+            <div class="d-flex flex-wrap justify-content-center gap-3 gap-md-4 small">
+                <a href="https://about.google" target="_blank" class="footer-link">About</a>
+                <a href="https://ads.google.com" target="_blank" class="footer-link">Advertising</a>
+                <a href="https://smallbusiness.withgoogle.com" target="_blank" class="footer-link">Business</a>
+                <span class="text-white-50 d-none d-sm-inline">|</span>
+                <a href="https://policies.google.com/privacy" target="_blank" class="footer-link">Privacy</a>
+                <a href="https://policies.google.com/terms" target="_blank" class="footer-link">Terms</a>
+                <a href="https://www.google.com/preferences" target="_blank" class="footer-link">Settings</a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const searchForm = document.querySelector('form');
+        const filterButtons = document.querySelectorAll('.filter-item');
+
+        function setActiveFilter(activeButton) {
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            activeButton.classList.add('active');
+        }
+        
+        document.getElementById('filter-images').addEventListener('click', function(e) {
+            setActiveFilter(this);
+            searchForm.action = "https://www.google.com/imghp";
+        });
+
+        document.getElementById('filter-videos').addEventListener('click', function(e) {
+            setActiveFilter(this);
+            searchForm.action = "https://www.google.com/search";
+            let tbmVideo = document.querySelector('input[name="tbm"]');
+            if (!tbmVideo) {
+                tbmVideo = document.createElement('input');
+                tbmVideo.type = 'hidden';
+                tbmVideo.name = 'tbm';
+                tbmVideo.value = 'vid';
+                searchForm.appendChild(tbmVideo);
+            } else {
+                tbmVideo.value = 'vid';
+            }
+        });
+
+        document.getElementById('filter-news').addEventListener('click', function(e) {
+            setActiveFilter(this);
+            searchForm.action = "https://www.google.com/search";
+            let tbmNews = document.querySelector('input[name="tbm"]');
+            if (!tbmNews) {
+                tbmNews = document.createElement('input');
+                tbmNews.type = 'hidden';
+                tbmNews.name = 'tbm';
+                tbmNews.value = 'nws';
+                searchForm.appendChild(tbmNews);
+            } else {
+                tbmNews.value = 'nws';
+            }
+        });
+
+        document.getElementById('filter-all').addEventListener('click', function(e) {
+            setActiveFilter(this);
+            searchForm.action = "https://www.google.com/search";
+            const tbm = document.querySelector('input[name="tbm"]');
+            if (tbm) tbm.remove();
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
